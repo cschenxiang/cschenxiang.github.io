@@ -95,7 +95,7 @@
       research.id = "research";
       research.innerHTML =
         "<h2>Research Interests</h2>" +
-        "<p>My research focuses on next-generation low-level computer vision, including visual foundation models, visual agents, and embodied low-level vision.</p>";
+        "<p>My research focuses on next-generation low-level computer vision, including visual foundation models, visual agents, and embodied vision enhancement.</p>";
       biographyText.after(research);
       const recruitment = main.querySelector(".infoblock");
       if (recruitment) research.after(recruitment);
